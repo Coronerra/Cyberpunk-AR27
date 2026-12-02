@@ -1,0 +1,27 @@
+Cyberpunk AR27 (part of Coronerra's Animation Revolution, AR27)
+Copyright 2026 Coronerra
+
+This product includes software developed by Coronerra as part of
+Coronerra's Animation Revolution (AR27): https://github.com/Coronerra/AR27
+
+Under the Apache License 2.0, anyone who redistributes this software or a modified
+version of it MUST keep this NOTICE file (credit to Coronerra / AR27) and state
+what they changed.
+
+Any public release of this software, or of a modified version of it, must also credit
+That Guy (Coronerra) as the original author of Coronerra's Animation Revolution (AR27)
+somewhere people will see it: the README, the mod page, or the in-app credits.
+Keeping this NOTICE file in the source is required, and it is not a substitute for
+that public credit.
+
+Third-party components (not covered by this licence; see their own terms):
+- FAB / FAH (github.com/noahcao): code Apache-2.0; model weights research and NON-COMMERCIAL use only,
+  downloaded by each user (through AR27's installer). Shared with AR27, not downloaded again.
+- SMPL, MANO, SAM 3D Body: separate licences, accepted by each user at sign-up; not redistributed.
+- WolvenKit CLI (github.com/WolvenKit/WolvenKit): GPL-3.0. Downloaded by the installer from its official
+  release and run as a separate program; no WolvenKit code is part of Cyberpunk AR27.
+- .NET SDK (Microsoft, MIT): downloaded by the installer from Microsoft; runs the WolvenKit import script.
+- Cyberpunk 2077 game files (CD PROJEKT RED): read from the user's own game; never shipped with Cyberpunk AR27.
+  A replacer mod made with it contains a modified copy of the replaced .anims file, as every animation
+  replacer does. Free, non-commercial fan content only (CD PROJEKT RED's fan content guidelines).
+- Not for adult content.

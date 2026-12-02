@@ -1,0 +1,77 @@
+# Cyberpunk AR27: this repository holds ONLY what ships in the user package. Nothing below may ever be committed.
+
+# team / personal notes, handoffs, logs, backups, reviews
+docs/
+CLAUDE.md
+*HANDOFF*
+*ACTING-VP*
+*STATUS*
+PLAN.md
+GROK-REVIEW*
+_grok_backup*/
+TEAM NOTES*/
+side-session-notes/
+
+# dev-only files and launchers
+installer/make_package.ps1
+installer/README_DEV.md
+tools/track_clip.ps1
+tools/glb_fk_check.py
+tools/inspect_cr2w.py
+tools/app/README.md
+Cyberpunk AR27.bat
+Cyberpunk AR27.lnk
+*.lnk
+
+# machine-specific settings and last jobs
+config.json
+**/cp_last_job.json
+*.log
+install_cyberpunk_log.txt
+
+# build output, work files, caches
+dist/
+work/
+build/
+out/
+__pycache__/
+*.pyc
+.cache/
+
+# models, weights, body models, tracking results
+*.pkl
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+SMPL*
+MANO*
+cache/
+FAB/
+FAH/
+venv-*/
+.venv*/
+
+# videos, captures, evidence screenshots
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.jxr
+docs/evidence/
+evidence/
+
+# game files and archives (never ours to ship)
+*.anims
+*.rig
+*.archive
+*.glb
+*.w2anims
+*.re
+*.zip
+*.7z
+*.md5
