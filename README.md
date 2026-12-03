@@ -13,6 +13,15 @@ Jackie, massive, fat, small, teens, children).
 Status: **alpha (0.0.1)**. Tested in game on V's inventory idles (male and female). See `MANUAL.md` for how to use
 it and `README_CYBERPUNK_AR27.md` (in the AR27 folder) for how to install it.
 
+## See it in action
+<p align="center">
+  <a href="https://youtu.be/iPU4XK0stEA" title="Watch on YouTube">
+    <img src="https://img.youtube.com/vi/iPU4XK0stEA/maxresdefault.jpg" alt="Cyberpunk AR27 comparison: original video and in game, side by side" width="85%">
+  </a>
+  <br>
+  <sub><b>▶ Watch on YouTube:</b> a workout clip converted by Cyberpunk AR27, side by side. Original video · in game.</sub>
+</p>
+
 ## Also play Skyrim?
 
 [AR27 for Skyrim](https://github.com/Coronerra/AR27) is the Skyrim version. If you play both, drop the files into the same AR27 folder. They share the tracking models and Python, so the big downloads happen once and a second copy doesn't bloat your hard drive. Forks and new game versions are welcome to use the same technique: one folder, shared resources, to save end users' drives.
