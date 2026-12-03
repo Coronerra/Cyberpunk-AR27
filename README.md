@@ -13,6 +13,10 @@ Jackie, massive, fat, small, teens, children).
 Status: **alpha (0.0.1)**. Tested in game on V's inventory idles (male and female). See `MANUAL.md` for how to use
 it and `README_CYBERPUNK_AR27.md` (in the AR27 folder) for how to install it.
 
+## Also play Skyrim?
+
+[AR27 for Skyrim](https://github.com/Coronerra/AR27) is the Skyrim version. If you play both, drop the files into the same AR27 folder. They share the tracking models and Python, so the big downloads happen once and a second copy doesn't bloat your hard drive. Forks and new game versions are welcome to use the same technique: one folder, shared resources, to save end users' drives.
+
 ## Credits and licence
 Cyberpunk AR27 is part of Coronerra's Animation Revolution (AR27), by **That Guy (Coronerra)**. Licence: Apache-2.0 (`LICENSE`, `NOTICE`). Anyone who shares this software, or a modified version of it, must keep the `NOTICE` file and **credit That Guy (Coronerra) as the original author of Coronerra's Animation Revolution (AR27) somewhere people will see it**: the README, the mod page, or the in-app credits. Keeping `NOTICE` in the source is required and is not a substitute for that public credit.
 
