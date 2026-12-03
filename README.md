@@ -26,6 +26,16 @@ it and `README_CYBERPUNK_AR27.md` (in the AR27 folder) for how to install it.
 
 [AR27 for Skyrim](https://github.com/Coronerra/AR27) is the Skyrim version. If you play both, drop the files into the same AR27 folder. They share the tracking models and Python, so the big downloads happen once and a second copy doesn't bloat your hard drive. Forks and new game versions are welcome to use the same technique: one folder, shared resources, to save end users' drives.
 
+## Why Skyrim and Cyberpunk?
+
+I started with Skyrim and had to fight with Grok and Claude, who thought it might not be possible. Then I had to hold Claude's hand building it. I've been working in SkyrimNet's Discord and saw we work with the Cyberpunk version as well. So I tested my theory on Cyberpunk and I was right. This can be applied to any skeleton-driven game.
+
+## What does the future hold?
+
+Whatever you can imagine. We're modders. We find a way. Create plugins for these to give them more or new options. Create AR27s for other games and share resources between versions so they don't bloat drives. Use it to develop your own game. Make movies... no more blue tracking dots needed. The future is now only limited to your own creativity and ingenuity.
+
+Join the revolution in the [SkyrimNet Discord](https://discord.gg/gHHS7HpJS9).
+
 ## Credits and licence
 Cyberpunk AR27 is part of Coronerra's Animation Revolution (AR27), by **That Guy (Coronerra)**. Licence: Apache-2.0 (`LICENSE`, `NOTICE`). Anyone who shares this software, or a modified version of it, must keep the `NOTICE` file and **credit That Guy (Coronerra) as the original author of Coronerra's Animation Revolution (AR27) somewhere people will see it**: the README, the mod page, or the in-app credits. Keeping `NOTICE` in the source is required and is not a substitute for that public credit.
 
