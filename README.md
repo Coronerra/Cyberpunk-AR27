@@ -22,3 +22,21 @@ Not for adult content. Free and non-commercial: the tracking model weights are l
 
 Teen and child body types are there for the game's own everyday idles only (the tool refuses adult or romantic animations).
 
+---
+
+<details>
+<summary><b>📜 Sit around, kids, as I tell you a story...</b></summary>
+
+Back when I was young, 2009, the community was so greedy they wanted everyone to use their mods and no one else's, with custom skeletons that overwrote each other's and forced modders to choose. Well, I was greedy and wanted them ALL! But I also wanted unity, for everyone to work together. So when I introduced the western world to the first [BBB](https://www.nexusmods.com/oblivion/mods/28235) system and breast bones, I made the [MAXIMUM COMPATIBILITY SKELETON](https://www.nexusmods.com/oblivion/mods/27945).
+
+Ever wonder why the XP32 folder is named "XP32 **Maximum** Skeleton Special Extended"? Yeah, he did that. My fingerprints are in all your systems. Love you, XP32! Thank you for taking that on in my absence.
+
+I then taught myself how to use Blender and animate, and HATED it. I didn't have time with little ones in my life, so I decided it was better to teach others and made the [tutorial on how to animate](https://www.nexusmods.com/oblivion/mods/28326). Then I made the [tutorial on how to transfer bone weights](https://www.nexusmods.com/oblivion/mods/28372).
+
+Those who learned from my tutorials perfected it and taught others, and so forth. This led to an animation revolution in 2010 where there were too many animations.
+
+I mostly stayed hidden in the shadows after that, helping other modders beta test and giving them tweaks. But now... now it is time to start another revolution.
+
+**SO LET THE 2027 REVOLUTION BEGIN!!!**
+
+</details>
